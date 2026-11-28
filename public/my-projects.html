@@ -3,24 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects by Jethro Roland Danocup, including SENTRi-X, QrderUP and UnravelME.">
+    <meta name="author" content="Jethro Roland Danocup">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jethro Roland Danocup">
+    <meta property="og:title" content="My Projects">
+    <meta property="og:description" content="Projects by Jethro Roland Danocup, including SENTRi-X, QrderUP and UnravelME.">
+    <meta property="og:url" content="https://jethroishere.github.io/portfolio-danocup/public/my-projects.html">
+    <meta property="og:image" content="https://jethroishere.github.io/portfolio-danocup/assets/images/portfolio-screenshot.png">
+    <meta property="og:image:alt" content="Home page of Jethro Roland Danocup's website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="My Projects">
+    <meta name="twitter:description" content="Projects by Jethro Roland Danocup, including SENTRi-X, QrderUP and UnravelME.">
+    <meta name="twitter:image" content="https://jethroishere.github.io/portfolio-danocup/assets/images/portfolio-screenshot.png">
+    <link rel="canonical" href="https://jethroishere.github.io/portfolio-danocup/public/my-projects.html">
+    <link rel="icon" type="image/png" href="../assets/images/Jethro.png">
+    <link rel="apple-touch-icon" href="../assets/images/Jethro.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather&amp;family=Poppins:wght@200;400;600&amp;display=swap" rel="stylesheet">
+    <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
     <title>My Projects</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles.css">
     <style>
-        html { background: url('../assets/images/Background5.png') no-repeat center center fixed; }
+        html {
+            background: #482e84 url('../assets/images/Background5.png') no-repeat center center fixed;
+            background-size: cover;
+        }
     </style>
 </head>
 <body>
     <header>
         <div class="nav-div">
             <nav class="nav-bar">
-                <h2 id="name">Jethro Roland Danocup</h2>
-                <input type="checkbox" id="nav-toggle" class="nav-toggle">
+                <h2 id="name"><a href="../index.html" aria-label="Jethro Roland Danocup, Home">Jethro Roland Danocup</a></h2>
+                <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
                 <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
                 <ul class="nav-bar-list">
                     <li class="nav-list"><a class="nav" href="../index.html">HOME</a></li>
@@ -36,7 +53,7 @@
 
         <main>
         <section class="content-section reveal">
-            <h2 class="section-heading">Projects</h2>
+            <h1 class="section-heading page-title">Projects</h1>
             <div class="projects-grid">
                 <article class="project-card reveal">
                     <img src="../projects/thumbnails/sentrix.jpg" alt="SENTRi-X">
@@ -44,8 +61,8 @@
                         <h3>SENTRi-X</h3>
                         <p class="description"><strong>Role:</strong> Thesis Project — Developer<br>Hybrid Random Forest + CNN intrusion detection for IoT networks with explainable AI (SHAP, LIME), trained on ToN-IoT, BoT-IoT and CIC-IDS2017, deployed live on a Raspberry Pi sensor.</p>
                         <ul class="tech-tags"><li><span>Python</span></li><li><span>Machine Learning</span></li><li><span>Explainable AI</span></li></ul>
-                        <a href="https://github.com/JethroIsHere/SENTRi-X" target="_blank" class="project-link">
-                            <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
+                        <a href="https://github.com/JethroIsHere/SENTRi-X" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
                         </a>
                     </div>
                 </article>
@@ -55,8 +72,8 @@
                         <h3>QrderUP</h3>
                         <p class="description"><strong>Role:</strong> Project Developer/Programmer<br>Coded the back end and connected the front-end with the database.</p>
                         <ul class="tech-tags"><li><span>Back-End</span></li><li><span>Database</span></li></ul>
-                        <a href="https://github.com/JethroIsHere/QrderUP.git" target="_blank" class="project-link">
-                            <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
+                        <a href="https://github.com/JethroIsHere/QrderUP" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
                         </a>
                     </div>
                 </article>
@@ -66,8 +83,8 @@
                         <h3>UnravelME</h3>
                         <p class="description"><strong>Role:</strong> Project Developer/Programmer<br>Coded the entire project as discussed by the team, from concept to execution.</p>
                         <ul class="tech-tags"><li><span>Full-Stack</span></li><li><span>Solo Developer</span></li></ul>
-                        <a href="https://github.com/JethroIsHere/UnravelMe.git" target="_blank" class="project-link">
-                           <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
+                        <a href="https://github.com/JethroIsHere/UnravelMe" target="_blank" rel="noopener noreferrer" class="project-link">
+                           <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
                         </a>
                     </div>
                 </article>
@@ -75,10 +92,10 @@
                     <img src="../projects/thumbnails/TheMosQuiteers_FinalPoster.png" alt="Panubli-on sang Walay Palad">
                      <div class="project-content">
                         <h3>Panubli-on sang Walay Palad</h3>
-                        <p class="description"><strong>Role:</strong> AI Tool Researcher & Film Director<br>Directed and generated a short film for SineAI using various AI tools.</p>
+                        <p class="description"><strong>Role:</strong> AI Tool Researcher &amp; Film Director<br>Directed and generated a short film for SineAI using various AI tools.</p>
                         <ul class="tech-tags"><li><span>AI Tools</span></li><li><span>Directing</span></li><li><span>Prompt Engineering</span></li></ul>
-                        <a href="https://aifest.ph/sineai-movies/panubli-on-sang-walay-palad/" target="_blank" class="project-link">
-                           <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
+                        <a href="https://aifest.ph/sineai-movies/panubli-on-sang-walay-palad/" target="_blank" rel="noopener noreferrer" class="project-link">
+                           <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
                         </a>
                     </div>
                 </article>
@@ -88,8 +105,8 @@
                         <h3>Istasyon Numero Nueve</h3>
                         <p class="description"><strong>Role:</strong> AI Filmmaker — Team ALL OF US ARE J<br>AI-assisted short film set during the 1942 Japanese occupation of Iloilo. Champion (Student Category) and Innovation in Storytelling Award, SineAI 2026.</p>
                         <ul class="tech-tags"><li><span>AI Tools</span></li><li><span>Directing</span></li><li><span>SineAI 2026</span></li></ul>
-                        <a href="https://aifest.ph/sineai-movies/all-of-us-are-j-2/" target="_blank" class="project-link">
-                            <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
+                        <a href="https://aifest.ph/sineai-movies/all-of-us-are-j-2/" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
                         </a>
                     </div>
                 </article>
@@ -97,10 +114,10 @@
                     <img src="../projects/thumbnails/laran.png" alt="Laran">
                      <div class="project-content">
                         <h3>Laran</h3>
-                        <p class="description"><strong>Role:</strong> Researcher & Writer<br>Aided in documentation and wireframing, and handled Q&A during the project pitch.</p>
+                        <p class="description"><strong>Role:</strong> Researcher &amp; Writer<br>Aided in documentation and wireframing, and handled Q&amp;A during the project pitch.</p>
                         <ul class="tech-tags"><li><span>Figma</span></li><li><span>Research</span></li><li><span>Documentation</span></li></ul>
-                        <a href="https://www.figma.com/proto/rHhcWkfjRJ1yuTwID5SC1O/SIKAPTala-Mockup?node-id=130-656&t=7clMFAOs0eiiOnbg-1" target="_blank" class="project-link">
-                           <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
+                        <a href="https://www.figma.com/proto/rHhcWkfjRJ1yuTwID5SC1O/SIKAPTala-Mockup?node-id=130-656&amp;t=7clMFAOs0eiiOnbg-1" target="_blank" rel="noopener noreferrer" class="project-link">
+                           <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
                         </a>
                     </div>
                 </article>
@@ -108,10 +125,10 @@
                     <img src="../projects/thumbnails/habiwork.png" alt="Habiwork">
                      <div class="project-content">
                         <h3>Habiwork</h3>
-                        <p class="description"><strong>Role:</strong> Researcher & Back-up Developer<br>Contributed to project documentation and the design of wireframes.</p>
+                        <p class="description"><strong>Role:</strong> Researcher &amp; Back-up Developer<br>Contributed to project documentation and the design of wireframes.</p>
                         <ul class="tech-tags"><li><span>Figma</span></li><li><span>UX/UI Design</span></li></ul>
-                        <a href="https://www.figma.com/proto/oLUxMRVk3BaYRbdXP3F73s/AIDEAS?node-id=0-1&t=teMEcQWIrT8X5ySj-1" target="_blank" class="project-link">
-                           <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
+                        <a href="https://www.figma.com/proto/oLUxMRVk3BaYRbdXP3F73s/AIDEAS?node-id=0-1&amp;t=teMEcQWIrT8X5ySj-1" target="_blank" rel="noopener noreferrer" class="project-link">
+                           <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
                         </a>
                     </div>
                 </article>
@@ -119,10 +136,10 @@
                     <img src="../projects/thumbnails/sibikosaccion.png" alt="Sibikosaccion">
                      <div class="project-content">
                         <h3>Sibikosaccion</h3>
-                        <p class="description"><strong>Role:</strong> Researcher & Writer<br>Assisted in the game's documentation and managed the Q&A portion of the pitch.</p>
+                        <p class="description"><strong>Role:</strong> Researcher &amp; Writer<br>Assisted in the game's documentation and managed the Q&amp;A portion of the pitch.</p>
                         <ul class="tech-tags"><li><span>Game Design</span></li><li><span>Documentation</span></li></ul>
-                        <a href="https://www.figma.com/proto/rHhcWkfjRJ1yuTwID5SC1O/SIKAPTala-Mockup?node-id=0-1&t=VuZV0jZVSgxBfrHe-1" target="_blank" class="project-link">
-                           <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
+                        <a href="https://www.figma.com/proto/rHhcWkfjRJ1yuTwID5SC1O/SIKAPTala-Mockup?node-id=0-1&amp;t=VuZV0jZVSgxBfrHe-1" target="_blank" rel="noopener noreferrer" class="project-link">
+                           <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
                         </a>
                     </div>
                 </article>
@@ -132,8 +149,8 @@
                         <h3>Curate</h3>
                         <p class="description"><strong>Role:</strong> AI / Full-stack Developer<br>Developed an AI art docent system using a Flask backend, static frontend, and fine-tuned Flan-T5 model to ground answers in artwork metadata.</p>
                         <ul class="tech-tags"><li><span>Python</span></li><li><span>Flask</span></li><li><span>AI Models</span></li></ul>
-                        <a href="https://github.com/JethroIsHere/Curate" target="_blank" class="project-link">
-                           <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
+                        <a href="https://github.com/JethroIsHere/Curate" target="_blank" rel="noopener noreferrer" class="project-link">
+                           <span>View Project</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
                         </a>
                     </div>
                 </article>
@@ -143,8 +160,8 @@
                         <h3>Featured Python Projects</h3>
                         <p class="description"><strong>Category:</strong> Python Portfolio Vault<br>My top-tier, most complex Python applications showcasing advanced concepts.</p>
                         <ul class="tech-tags"><li><span>Python</span></li><li><span>Full-Stack</span></li><li><span>APIs</span></li></ul>
-                        <a href="https://github.com/JethroIsHere/Python-Portfolio-Compilation/tree/main/01_Featured_Projects" target="_blank" class="project-link">
-                           <span>View Projects</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
+                        <a href="https://github.com/JethroIsHere/Python-Portfolio-Compilation/tree/main/01_Featured_Projects" target="_blank" rel="noopener noreferrer" class="project-link">
+                           <span>View Projects</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
                         </a>
                     </div>
                 </article>
@@ -154,19 +171,19 @@
                         <h3>Mid-Level Python Apps</h3>
                         <p class="description"><strong>Category:</strong> Python Portfolio Vault<br>Mid-sized automated bots, GUI apps, data trackers, and utility scripts.</p>
                         <ul class="tech-tags"><li><span>Python</span></li><li><span>Automation</span></li><li><span>Data</span></li></ul>
-                        <a href="https://github.com/JethroIsHere/Python-Portfolio-Compilation/tree/main/02_Mid_Level_Apps" target="_blank" class="project-link">
-                           <span>View Projects</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
+                        <a href="https://github.com/JethroIsHere/Python-Portfolio-Compilation/tree/main/02_Mid_Level_Apps" target="_blank" rel="noopener noreferrer" class="project-link">
+                           <span>View Projects</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
                         </a>
                     </div>
                 </article>
                 <article class="project-card reveal">
                     <img src="../projects/thumbnails/python_minigames.png" alt="Python Mini Games">
                     <div class="project-content">
-                        <h3>Python Mini Games & Scripts</h3>
+                        <h3>Python Mini Games &amp; Scripts</h3>
                         <p class="description"><strong>Category:</strong> Python Portfolio Vault<br>A collection of classic arcade games and fun scripts built purely in Python.</p>
                         <ul class="tech-tags"><li><span>Python</span></li><li><span>OOP</span></li><li><span>Turtle</span></li></ul>
-                        <a href="https://github.com/JethroIsHere/Python-Portfolio-Compilation/tree/main/03_Mini_Projects_and_Games" target="_blank" class="project-link">
-                           <span>View Projects</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
+                        <a href="https://github.com/JethroIsHere/Python-Portfolio-Compilation/tree/main/03_Mini_Projects_and_Games" target="_blank" rel="noopener noreferrer" class="project-link">
+                           <span>View Projects</span><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/></svg>
                         </a>
                     </div>
                 </article>
@@ -176,9 +193,10 @@
 
     <footer>
         <div class="social-icons">
-            <a href="https://github.com/JethroIsHere" target="_blank" aria-label="GitHub Profile"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
-            <a href="https://www.facebook.com/jethro.roland.danocup" target="_blank" aria-label="Facebook Profile"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0 0 3.596 0 8.049c0 4.051 2.956 7.424 6.838 7.951v-5.625h-2.03V8.05H6.838V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.882-.527 6.75-3.901 6.75-7.951z"/></svg></a>
-            <a href="https://www.instagram.com/___ro__n_/?igsh=MWV2Nm1pdWdqazNraw%3D%3D&utm_source=qr#" target="_blank" aria-label="Instagram Profile"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 8 0zm0 1.442c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.282.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.231 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.843-.038 1.096-.047 3.232-.047zM8 4.908a3.092 3.092 0 1 0 0 6.184 3.092 3.092 0 0 0 0-6.184zm0 5.165a2.072 2.072 0 1 1 0-4.144 2.072 2.072 0 0 1 0 4.144zM12.636 2.886a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92z"/></svg></a>
+            <a href="https://github.com/JethroIsHere" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+            <a href="https://www.linkedin.com/in/jethro-roland-danocup-21484a410" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="currentColor" aria-hidden="true" focusable="false"><path d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z"/></svg></a>
+            <a href="https://www.facebook.com/jethro.roland.danocup" target="_blank" rel="noopener noreferrer" aria-label="Facebook Profile"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0 0 3.596 0 8.049c0 4.051 2.956 7.424 6.838 7.951v-5.625h-2.03V8.05H6.838V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.882-.527 6.75-3.901 6.75-7.951z"/></svg></a>
+            <a href="https://www.instagram.com/___ro__n_/?igsh=MWV2Nm1pdWdqazNraw%3D%3D&amp;utm_source=qr#" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 8 0zm0 1.442c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.282.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.231 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.843-.038 1.096-.047 3.232-.047zM8 4.908a3.092 3.092 0 1 0 0 6.184 3.092 3.092 0 0 0 0-6.184zm0 5.165a2.072 2.072 0 1 1 0-4.144 2.072 2.072 0 0 1 0 4.144zM12.636 2.886a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92z"/></svg></a>
         </div>
         <div class="footer-copyright">
             &copy; <span id="current-year"></span> Jethro Roland Danocup. All Rights Reserved.
@@ -187,8 +205,17 @@
 
     <script>
         document.getElementById('current-year').textContent = new Date().getFullYear();
-        
+
         const revealElements = document.querySelectorAll('.reveal');
+        // Show what is already on screen right away; only content further down fades in on scroll.
+        revealElements.forEach(elem => {
+            if (elem.getBoundingClientRect().top < window.innerHeight) {
+                elem.classList.add('active', 'instant');
+            }
+        });
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+            revealElements.forEach(elem => elem.classList.remove('instant'));
+        }));
         const revealOnScroll = new IntersectionObserver((entries, observer) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {

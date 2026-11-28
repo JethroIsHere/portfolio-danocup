@@ -3,12 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sanctuary - Jethro Roland Danocup</title>
+    <meta name="description" content="A Moment of Calm: a hidden, quiet space on Jethro Roland Danocup's website.">
+    <meta name="author" content="Jethro Roland Danocup">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jethro Roland Danocup">
+    <meta property="og:title" content="Sanctuary - Jethro Roland Danocup">
+    <meta property="og:description" content="A Moment of Calm: a hidden, quiet space on Jethro Roland Danocup's website.">
+    <meta property="og:url" content="https://jethroishere.github.io/portfolio-danocup/public/sanctuary.html">
+    <meta property="og:image" content="https://jethroishere.github.io/portfolio-danocup/assets/images/portfolio-screenshot.png">
+    <meta property="og:image:alt" content="Home page of Jethro Roland Danocup's website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sanctuary - Jethro Roland Danocup">
+    <meta name="twitter:description" content="A Moment of Calm: a hidden, quiet space on Jethro Roland Danocup's website.">
+    <meta name="twitter:image" content="https://jethroishere.github.io/portfolio-danocup/assets/images/portfolio-screenshot.png">
+    <link rel="canonical" href="https://jethroishere.github.io/portfolio-danocup/public/sanctuary.html">
+    <link rel="icon" type="image/png" href="../assets/images/Jethro.png">
+    <link rel="apple-touch-icon" href="../assets/images/Jethro.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather&amp;family=Poppins:wght@200;400;600&amp;display=swap" rel="stylesheet">
+    <title>Sanctuary - Jethro Roland Danocup</title>
     <style>
         /* Base page styling */
         html {
@@ -54,7 +68,7 @@
         .background-aurora .stars-layer-1 { box-shadow: 0 0 1000px 1000px rgba(255, 255, 255, 0.05); }
         .background-aurora .stars-layer-2 { box-shadow: 0 0 500px 500px rgba(255, 255, 255, 0.03); animation-duration: 250s; }
         .background-aurora .stars-layer-3 { box-shadow: 0 0 200px 200px rgba(255, 255, 255, 0.02); animation-duration: 300s; }
-        
+
         @keyframes moveStars {
             from { background-position: 0 0; }
             to { background-position: 100% 100%; }
@@ -67,7 +81,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: 
+            background:
                 radial-gradient(circle at 10% 20%, rgba(0, 229, 255, 0.1) 0%, transparent 50%),
                 radial-gradient(circle at 90% 80%, rgba(147, 151, 233, 0.1) 0%, transparent 50%);
             animation: cosmicDrift 180s linear infinite;
@@ -113,7 +127,7 @@
             right: -40vw;
             animation: swirlTwo 35s infinite;
         }
-        
+
         .blob-three {
             background: radial-gradient(circle, #e0e0e0, #00e5ff, #feca57);
             width: 90vw;
@@ -149,7 +163,7 @@
             left: -10vw;
             animation: swirlSix 55s infinite;
         }
-        
+
         .blob-seven {
             background: radial-gradient(circle, #feca57, #e0e0e0, #ff6b6b);
             width: 80vw;
@@ -182,7 +196,7 @@
             45% { transform: translate(-30vw, 20vh) rotate(150deg) scale(1.4); }
             100% { transform: translate(0, 0) rotate(300deg) scale(1); }
         }
-        
+
         @keyframes swirlFive {
             0% { transform: translate(0, 0) rotate(0deg) scale(1.3); }
             55% { transform: translate(40vw, -30vh) rotate(-200deg) scale(1); }
@@ -200,7 +214,7 @@
             40% { transform: translate(-20vw, 40vh) rotate(160deg) scale(1); }
             100% { transform: translate(0, 0) rotate(320deg) scale(1.2); }
         }
-        
+
         /* --- Content Styling --- */
         main.sanctuary-main {
             display: flex;
@@ -222,7 +236,7 @@
             transform: translateY(50px);
             transition: opacity 1.5s ease-out, transform 1.5s ease-out;
         }
-        
+
         .sanctuary-section.visible {
             opacity: 1;
             transform: translateY(0);
@@ -235,7 +249,7 @@
             font-size: clamp(2.5rem, 6vw, 4rem);
             margin-bottom: 1rem;
         }
-        
+
         .sanctuary-section h2 {
             font-size: clamp(2rem, 4vw, 3rem);
             margin-top: 5rem;
@@ -294,7 +308,7 @@
             background: linear-gradient(45deg, #ff007f, #feca57);
             animation: floatOrb 28s infinite alternate, pulseOrb 6.5s infinite;
         }
-        
+
         @keyframes floatOrb {
             0% { transform: translate(-150px, 0) scale(1); }
             50% { transform: translate(150px, 50px) scale(1.1); }
@@ -306,7 +320,7 @@
             50% { box-shadow: 0 0 30px #00e5ff; }
             100% { box-shadow: 0 0 10px #00e5ff; }
         }
-        
+
         .back-button {
             background: transparent;
             border: 2px solid #00e5ff;
@@ -325,7 +339,7 @@
             transform: translateY(-3px) scale(1.05);
             box-shadow: 0 5px 20px rgba(0, 229, 255, 0.7);
         }
-        
+
         #music-control {
             position: fixed;
             bottom: 30px;
@@ -354,6 +368,82 @@
             height: 24px;
             color: #d1f7ff;
         }
+
+        /* Readability: a soft dark veil over the aurora so the light text stays legible */
+        .background-aurora::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(6, 4, 20, 0.55);
+        }
+        .sanctuary-section h1, .sanctuary-section h2 {
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.75), 0 0 10px #00e5ff, 0 0 20px #00e5ff;
+        }
+        .sanctuary-section p {
+            color: #ffffff;
+            font-weight: 400;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85), 0 0 12px rgba(0, 0, 0, 0.6);
+        }
+        main.sanctuary-main {
+            overflow-x: clip;
+        }
+        /* Always-visible way back */
+        .sanctuary-home-link {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 9999;
+            padding: 8px 18px;
+            border-radius: 50px;
+            border: 1px solid rgba(0, 229, 255, 0.6);
+            background: rgba(15, 12, 41, 0.75);
+            color: #d1f7ff;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .sanctuary-home-link:hover,
+        .sanctuary-home-link:focus-visible {
+            background-color: #00e5ff;
+            color: #0f0c29;
+        }
+        .back-button {
+            font-family: 'Poppins', sans-serif;
+            display: inline-block;
+        }
+        #music-control {
+            padding: 0;
+            font: inherit;
+            -webkit-appearance: none;
+            appearance: none;
+        }
+        #music-control:focus-visible,
+        .back-button:focus-visible,
+        .sanctuary-home-link:focus-visible {
+            outline: 2px solid #d1f7ff;
+            outline-offset: 3px;
+        }
+        /* Narrow screens: keep text out of the fixed music button's corner.
+           The button is fixed bottom-right, and centred text spans the full
+           width on a phone, so without a reserved gutter it covers a line
+           of text whenever that line scrolls under it. */
+        @media (max-width: 600px) {
+            #music-control {
+                width: 44px;
+                height: 44px;
+                bottom: 16px;
+                right: 16px;
+            }
+            .sanctuary-section {
+                padding-right: 60px;
+                box-sizing: border-box;
+            }
+        }
     </style>
 </head>
 <body>
@@ -371,6 +461,7 @@
         <div class="stars-layer-3"></div>
     </div>
 
+    <a href="../index.html" class="sanctuary-home-link">&larr; Back to Home</a>
     <main class="sanctuary-main">
         <section class="sanctuary-section">
             <h1>A Moment of Calm</h1>
@@ -399,7 +490,7 @@
                 Just like the ever-moving aurora, creativity is a constant flow. It doesn't have to be rigid or structured. This space is a reminder to embrace the fluid and dynamic nature of imagination.
             </p>
         </section>
-        
+
         <section class="sanctuary-section last-section">
             <h2>The Endless Dream</h2>
             <p>
@@ -409,14 +500,14 @@
         </section>
     </main>
 
-    <audio id="background-music" loop autoplay>
-        <source src="../assets/music/003 - Welcome to the World of Pokémon!.mp3">
+    <audio id="background-music" loop preload="none">
+        <source src="../assets/music/003%20-%20Welcome%20to%20the%20World%20of%20Pok%C3%A9mon!.mp3" type="audio/mpeg">
     </audio>
-    <div id="music-control">
-        <svg id="play-icon" style="display: none;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-        <svg id="pause-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
-    </div>
-    
+    <button type="button" id="music-control" aria-label="Pause background music" title="Pause background music">
+        <svg id="play-icon" aria-hidden="true" style="display: none;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        <svg id="pause-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+    </button>
+
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const music = document.getElementById('background-music');
@@ -426,32 +517,34 @@
             const lastSection = document.querySelector('.last-section');
             const backButton = document.querySelector('.back-button');
 
-            music.play().catch(e => console.error('Autoplay was prevented:', e));
-
-            if (musicControl) {
-                const togglePlay = () => {
-                    if (music.paused) {
-                        music.play().then(() => {
-                            playIcon.style.display = 'none';
-                            pauseIcon.style.display = 'block';
-                        }).catch(e => console.error('Play failed after user interaction:', e));
-                    } else {
-                        music.pause();
-                        playIcon.style.display = 'block';
-                        pauseIcon.style.display = 'none';
-                    }
-                };
-                
-                musicControl.addEventListener('click', togglePlay);
-            }
-            
+            // Keep the button in step with what the audio is really doing (browsers may block autoplay).
+            const syncMusicButton = () => {
+                const playing = !music.paused;
+                playIcon.style.display = playing ? 'none' : 'block';
+                pauseIcon.style.display = playing ? 'block' : 'none';
+                const label = playing ? 'Pause background music' : 'Play background music';
+                musicControl.setAttribute('aria-label', label);
+                musicControl.title = label;
+            };
+            music.addEventListener('play', syncMusicButton);
+            music.addEventListener('pause', syncMusicButton);
+            syncMusicButton();
+            // The page starts its music on entry, as before; if the browser blocks that, the button simply shows Play.
+            music.play().catch(() => syncMusicButton());
+            musicControl.addEventListener('click', () => {
+                if (music.paused) {
+                    music.play().catch(() => syncMusicButton());
+                } else {
+                    music.pause();
+                }
+            });
             const sections = document.querySelectorAll('.sanctuary-section');
             const observerOptions = {
                 root: null,
                 rootMargin: '0px',
                 threshold: 0.1
             };
-            
+
             const sectionObserver = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
@@ -463,7 +556,7 @@
             sections.forEach(section => {
                 sectionObserver.observe(section);
             });
-            
+
             const backButtonObserver = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
